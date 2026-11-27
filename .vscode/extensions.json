@@ -1,0 +1,11 @@
+{
+    "recommendations": [
+        "bmewburn.vscode-intelephense-client"
+    ],
+    "unwantedRecommendations": [
+        // Requires a local PHP installation and conflicts with Intelephense.
+        "felixfbecker.php-intellisense",
+        // Overlaps with Intelephense (duplicate completions/diagnostics).
+        "devsense.phptools-vscode"
+    ]
+}

@@ -1,0 +1,14 @@
+{
+    // PHP only exists inside the Docker container, not on the host.
+    // Disable VS Code's built-in PHP validation/suggestions (they need a local
+    // PHP binary) and let Intelephense handle IntelliSense, diagnostics and formatting.
+    "php.validate.enable": false,
+    "php.suggest.basic": false,
+
+    // Match the PHP version of the container (docker/app/Dockerfile).
+    "intelephense.environment.phpVersion": "8.4.0",
+
+    "[php]": {
+        "editor.defaultFormatter": "bmewburn.vscode-intelephense-client"
+    }
+}
