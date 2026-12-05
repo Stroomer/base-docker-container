@@ -10,9 +10,7 @@
 </head>
 <body>
     <?php
-        include_once __DIR__ . '/constants.php';
-        //include_once __DIR__ . '/caesar.php';
-        include_once __DIR__ . '/vigenere.php';
+        echo "HELLO FROM PHP";
     ?>
 </body>
 </html>
